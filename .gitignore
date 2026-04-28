@@ -1,0 +1,33 @@
+# Fichiers de configuration sensibles
+config/config.php
+
+# Dépendances
+vendor/
+node_modules/
+
+# Uploads utilisateurs (ne pas versionner les fichiers uploadés)
+assets/img/uploads/*
+!assets/img/uploads/.gitkeep
+
+# Logs
+*.log
+logs/
+
+# Fichiers système
+.DS_Store
+Thumbs.db
+desktop.ini
+
+# IDE / Éditeurs
+.vscode/
+.idea/
+*.sublime-project
+*.sublime-workspace
+
+# Fichiers temporaires PHP
+*.tmp
+*.cache
+
+# Variables d'environnement
+.env
+.env.local
