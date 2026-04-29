@@ -1,0 +1,11 @@
+User-agent: *
+Allow: /
+Disallow: /admin/
+Disallow: /api/
+Disallow: /config/
+Disallow: /includes/
+Disallow: /panier.php
+Disallow: /commande.php
+Disallow: /compte.php
+
+Sitemap: https://magicbruch.logtech.tech/sitemap.xml

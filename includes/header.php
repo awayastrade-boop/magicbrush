@@ -14,6 +14,14 @@ if (isset($_SESSION['cart'])) {
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title><?= htmlspecialchars($page_title) ?></title>
     <meta name="description" content="Magic Brush — Brosses de toilettage premium pour chiens et chats. Douceur, qualité et efficacité pour le bien-être de votre animal.">
+    
+    <!-- SEO et Open Graph (Réseaux sociaux) -->
+    <meta property="og:title" content="<?= htmlspecialchars($page_title) ?>">
+    <meta property="og:description" content="Magic Brush — Brosses de toilettage premium pour chiens et chats.">
+    <meta property="og:type" content="website">
+    <meta property="og:url" content="<?= defined('SITE_URL') ? htmlspecialchars(SITE_URL . $_SERVER['REQUEST_URI']) : '' ?>">
+    <meta property="og:image" content="<?= defined('SITE_URL') ? htmlspecialchars(SITE_URL . '/assets/img/logo-VosSC8x9.png') : '' ?>">
+    <meta name="twitter:card" content="summary_large_image">
     <link rel="stylesheet" href="assets/css/style.css">
     <script src="https://unpkg.com/@phosphor-icons/web"></script>
 </head>
