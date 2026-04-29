@@ -1,0 +1,33 @@
+name: Déploiement FTP Magic Brush
+
+on:
+  push:
+    branches:
+      - main
+      - master # Au cas où la branche principale s'appelle master
+
+jobs:
+  deploy:
+    name: Déploiement vers le serveur
+    runs-on: ubuntu-latest
+    
+    steps:
+    - name: 🚚 Récupération du code
+      uses: actions/checkout@v4
+      
+    - name: 📂 Envoi des fichiers via FTP
+      uses: SamKirkland/FTP-Deploy-Action@v4.3.4
+      with:
+        server: ${{ secrets.FTP_SERVER }}
+        username: ${{ secrets.FTP_USERNAME }}
+        password: ${{ secrets.FTP_PASSWORD }}
+        # Le dossier cible sur votre serveur (souvent /public_html/, /www/ ou /htdocs/)
+        server-dir: /public_html/ 
+        exclude: |
+          **/.git*
+          **/.git*/**
+          .github/**
+          magic_brush_projet.md
+          sync-to-xampp.ps1
+          schema.sql
+          config/config.php
